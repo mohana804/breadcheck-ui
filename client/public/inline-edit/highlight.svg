@@ -1,0 +1,10 @@
+<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Highlighter pen body (diagonal) -->
+  <rect x="4" y="1" width="8" height="2.5" fill="#FFD700" stroke="#000" stroke-width="0.5" rx="0.3" transform="rotate(45 8 2.25)"/>
+  <!-- Pen tip pointing down -->
+  <polygon points="8.5,9 9.5,11 7.5,11" fill="#FFD700" stroke="#000" stroke-width="0.5"/>
+  <!-- Pen cap -->
+  <circle cx="5" cy="3" r="1" fill="#666" stroke="#000" stroke-width="0.3"/>
+  <!-- Highlight mark under the pen -->
+  <rect x="4" y="12" width="8" height="2" fill="#FFD700" opacity="0.8" rx="1"/>
+</svg>

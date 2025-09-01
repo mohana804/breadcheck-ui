@@ -1,0 +1,17 @@
+.ag-rich-select {
+  flex: 1 !important;
+  flex-direction: column !important;
+}
+
+.ag-rich-select-value {
+  width: 100% !important;
+}
+
+.ag-cell-wrapper.ag-row-group-leaf-indent.ag-row-group-indent-0 {
+  margin-left: 0px !important;
+}
+
+.dimension-table .ant-picker.ant-picker-outlined,
+.dimension-table .ant-select-selector {
+  padding-left: 0px !important;
+}

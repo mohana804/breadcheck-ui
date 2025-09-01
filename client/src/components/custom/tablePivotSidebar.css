@@ -1,0 +1,16 @@
+.ag-column-drop-cell {
+  color: #ffffffe5 !important;
+  border-radius: 8px !important;
+}
+
+.ag-column-drop-list[aria-label='Row Groups'] .ag-column-drop-cell {
+  background: #6161ff !important;
+}
+
+.ag-column-drop-list[aria-label='Values'] .ag-column-drop-cell {
+  background: #52c41a !important;
+}
+
+.ag-column-drop-list[aria-label='Column Labels'] .ag-column-drop-cell {
+  background: #fa8c16 !important;
+}

@@ -1,0 +1,82 @@
+{
+  "vendor": "TM",
+  "fields": {
+    "supplier": {
+      "name": "NOKIA SERVICES AND NETWORKS MALAYSIA SDN. BHD.",
+      "address_street": "LEVEL 25, THE GARDENS, SOUTH TOWER LINGKARAN SYED PUTRA",
+      "address_city": "59200 KUALA LUMPUR",
+      "address_country": "MALAYSIA",
+      "contact_name": "MOHD NASIR SUDIN",
+      "contact_email": "",
+      "contact_phone": "019-3204455",
+      "Attention": "MOHD NASIR SUDIN",
+      "Tel No": "019-3204455",
+      "Fax No": "60 03 2028 0422"
+    },
+    "purchaser": {
+      "name": "TM Technology Services Sdn Bhd (formerly known as Webe Digital Sdn Bhd)",
+      "address_street": "Level 19, TM Annexe 1, No 1 Jalan Pantai Jaya, Off Jalan Pantai Baru",
+      "address_city": "50672 Kuala Lumpur",
+      "address_country": "MALAYSIA",
+      "person_name": "",
+      "person_email": "",
+      "person_phone": "",
+      "invoices_note": "Invoices and supporting documents to be uploaded through SUS Portal"
+    },
+    "PO info": {
+      "PO Number": "4902172647",
+      "PO Date": "26.11.2023",
+      "Contract No": "3400010921",
+      "Payment Terms": "SVC 45days: Flexi 45,50,5RS",
+      "Incoterms": "",
+      "Project/Cost Center": "TMCA/222715 OLT JKN_G020 NOKIA MODERNIZATION",
+      "Tracking No": "42SB24ES",
+      "Project Manager": "Arif Hazmi Bin Yaacob",
+      "Contact Person": "Asymawi Bin Ayob",
+      "Contact No": "03-20795038"
+    },
+    "shipping_info": {
+      "Delivert to": "TM Selangor, MALAYSIA"
+    },
+    "total": "22,307.48",
+    "currency": "MYR",
+    "note_to_supplier": "",
+    "terms_and_conditions": "Should the Sales Tax/Service Tax value stated in the Purchase Order differs from the Supplier's Invoice, payment shall be made in accordance to the accepted Supplier's Invoice.",
+    "purchase_order_confirmation": "This Purchase Order is computer generated and no signature is required.",
+    "invoicing": "TM Technology Services Sdn Bhd 200201003726 (571389-H) (formerly known as Webe Digital Sdn Bhd) Level 51, Menara TM,Jalan Pantai Baharu 50672 Kuala Lumpur Malaysia Tel: +603 2240 9494 Fax:+603 2283 2415"
+  },
+  "table": {
+    "headers": [
+      "Item No",
+      "Material No / Service No",
+      "Description",
+      "Delivery Date",
+      "Order Qty",
+      "UOM",
+      "Unit Price",
+      "Total Price"
+    ],
+    "rows": [
+      {
+        "Item No": "1",
+        "Material No / Service No": "0000000490",
+        "Description": "ES Migration OLT PenM (per OLT)",
+        "Delivery Date": "29.12.2023",
+        "Order Qty": "3",
+        "UOM": "AU",
+        "Unit Price": "7,014.93",
+        "Total Price": "21,044.79"
+      }
+    ],
+    "others": {
+      "SST 6% Service Purch 6.00 %": "1,262.69",
+      "Net": "22,307.48",
+      "Total Gross": "21,044.79",
+      "Total Discount / Surcharge": "0.00",
+      "Total Sales Tax / Services Tax": "1,262.69",
+      "Subtotal": "22,307.48",
+      "Total Amount": "22,307.48",
+      "Currency": "MYR"
+    }
+  }
+}

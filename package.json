@@ -1,0 +1,30 @@
+{
+  "name": "qworks-app",
+  "version": "1.0.0",
+  "description": "qworks-app",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "nodemon server/src/server.ts",
+    "client": "cd client && npm run start:dev",
+    "server-install": "cd server && npm install",
+    "client-install": "cd client && npm install --legacy-peer-deps",
+    "install-all": "concurrently \"npm run server-install\" \"npm run client-install\" ",
+    "start": "concurrently \"nodemon server/src/server.ts\" \"cd client && npm run start\"",
+    "start:dev": "concurrently \"node server/src/server.ts\" \"cd client && npm run start:dev\"",
+    "start:demo": "concurrently \"node server/src/server.ts\" \"cd client && npm run start:demo\"",
+    "build:dev": "cd client && npm run build:dev",
+    "build:demo": "concurrently \"node server/src/server.ts\" \"cd client && npm run build:demo\"",
+    "lint-and-fix": "concurrently \"cd server && npm run lint-and-fix\" \"cd client && npm run lint-and-fix\"",
+    "prettier-format": "concurrently \"cd server && prettier-format\" \"cd client && prettier-format\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "next": "^15.4.6"
+  }
+}

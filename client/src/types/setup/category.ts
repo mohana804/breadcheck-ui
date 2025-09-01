@@ -1,0 +1,30 @@
+import { ITag } from '../common';
+
+export type ICategory = {
+  id: string;
+  name: string;
+  description: string;
+  ownerId: string;
+  ownerName: string;
+  status: string;
+  qwExtId: string;
+  isActive: boolean;
+  isLatest: boolean;
+  createdBy: string;
+  createdDate: number;
+  lastModifiedBy: string;
+  lastModifiedDate: number;
+  tags: ITag[];
+  tenantId: string;
+  customFields: any;
+  rootOffering: boolean;
+  primordial: false;
+  ancestor: false;
+  rootId: string;
+  primordialId: string;
+  type: string;
+  image: string;
+  isSearchable: boolean;
+  searchable: boolean;
+  kvTags: any[];
+};

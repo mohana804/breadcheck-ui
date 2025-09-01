@@ -1,0 +1,72 @@
+.border-right {
+  border-right: 1px solid #ccc !important;
+}
+
+.border-left {
+  border-left: 1px solid #ccc !important;
+}
+
+.base-price-cell {
+  border-left: 1px solid #ccc !important;
+  border-bottom: none;
+}
+
+.ag-header-group-cell.ag-header-group-cell-no-group {
+  border-right: 1px solid #ccc !important;
+}
+
+.icon-header-cell {
+  border-right: 1px solid #ccc !important;
+  font-size: 20px;
+}
+
+.icon-header-cell .ag-header-cell-comp-wrapper {
+  justify-content: center !important;
+  color: #6161ff !important;
+}
+
+.quantity-input {
+  width: 100px;
+  height: 70%;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  text-align: center;
+  padding-inline: 10px;
+  outline: none;
+}
+
+/* .ag-cell {
+  border-right: 1px solid #ccc !important;
+} */
+
+.price-point-row > .ag-cell {
+  background-color: #E6F4FF !important;
+}
+
+.price-point-row .ant-input.ant-input-disabled, .price-point-row .ant-select .ant-select-selector {
+  color: #4096FF !important;
+  border: 1px solid #4096FF !important;
+  background-color: unset !important;
+  box-shadow: unset !important;
+  opacity: 50%;
+}
+
+.price-point-row .ant-select-arrow {
+  color: #4096FF !important;
+}
+
+.recipe-row > .ag-cell {
+  background-color: #F9F0FF !important;
+}
+
+.recipe-row .ant-input.ant-input-disabled, .recipe-row .ant-select .ant-select-selector {
+  color: #9254DE !important;
+  border: 1px solid #9254DE !important;
+  background-color: unset !important;
+  box-shadow: unset !important;
+  opacity: 50%;
+}
+
+.discount-row > .ag-cell {
+  background-color: #FFF7E6 !important;
+}

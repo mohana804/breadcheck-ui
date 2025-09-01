@@ -1,0 +1,37 @@
+.cke-chat-custom {
+    table {
+        border: 1px double #b3b3b3;
+        border-collapse: collapse;
+        border-spacing: 0;
+        height: 100%;
+        width: 100%;
+        thead {
+            display: table-header-group;
+            vertical-align: middle;
+            unicode-bidi: isolate;
+            border-color: inherit;
+        }
+    
+        th, 
+        td {
+            border: 1px solid #bfbfbf;
+            min-width: 2em;
+            padding: .4em;
+            background: white;
+        }
+    
+        tr {
+            display: table-row;
+            vertical-align: inherit;
+            unicode-bidi: isolate;
+            border-color: inherit;
+        }
+        th {
+            background: rgba(0, 0, 0, .05);
+            font-weight: 700;
+            border: 1px solid #bfbfbf;
+            min-width: 2em;
+            padding: .4em;
+        }
+    }
+}

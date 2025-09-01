@@ -1,0 +1,147 @@
+#tree {
+  display: inline-block;
+  padding: 10px;
+}
+
+#tree * {
+  box-sizing: border-box;
+}
+
+#tree .branch {
+  padding: 5px 0 5px 0;
+}
+
+#tree .branch.has-entry {
+  padding: 5px 0 5px 65px;
+}
+
+#tree .entry.condition-group .branch.has-entry {
+  padding: 5px 0 5px 90px;
+}
+
+#tree .branch.has-entry .combination.is-group {
+  transform: translate(calc(-100% - 36px), -50%);
+}
+
+#tree .branch.has-entry .combination {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  transform: translate(calc(-100% - 20px), -50%);
+}
+
+#tree .branch:not(:first-child) {
+  margin-left: 170px;
+}
+
+#tree .branch:not(:first-child):after {
+  content: '';
+  width: 35px;
+  border-top: 1px solid #6161ff;
+  position: absolute;
+  left: 150px;
+  top: 50%;
+  margin-top: 1px;
+}
+
+#tree .entry.condition-group .entry .branch:not(:first-child):after {
+  border-top: 1px solid #FFA940;
+}
+
+.entry {
+  position: relative;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.entry:last-child {
+  margin-bottom: 0px;
+}
+
+.entry:before {
+  content: '';
+  height: calc(100% + 12px);
+  border-left: 1px solid #6161ff;
+  position: absolute;
+  left: -50px;
+}
+
+.entry.condition-group .entry:before {
+  border-left: 1px solid #FFA940;
+}
+
+.entry:has(+ .entry.condition-group):first-child:before {
+  height: calc(50% + 13px + 1rem);
+}
+
+.entry:has(+ .entry.condition-group):before {
+  height: calc(100% + 13px + 1rem);
+}
+
+.entry.condition-group:before {
+  height: calc(100% + 12px);
+  left: -51px;
+}
+
+.entry:first-child:after {
+  height: 10px;
+  border-radius: 10px 0 0 0;
+}
+
+.entry:first-child:before {
+  width: 10px;
+  height: calc(50% + 12px);
+  top: 50%;
+  margin-top: 1px;
+  border-radius: 10px 0 0 0;
+}
+
+.entry:after {
+  content: '';
+  width: 50px;
+  transition: border 0.5s;
+  border-top: 1px solid #6161ff;
+  position: absolute;
+  left: -50px;
+  top: calc(50% - 1px);
+  margin-top: 1px;
+}
+
+.entry.condition-group .entry::after {
+  border-top: 1px solid #FFA940;
+}
+
+.entry:last-child:before {
+  width: 10px;
+  height: 50%;
+  border-radius: 0 0 0 10px;
+}
+
+.entry.condition-group:last-child:before {
+  height: calc(50% - 1rem);
+}
+
+.entry:last-child:after {
+  height: 10px;
+  border-top: none;
+  transition: border 0.5s;
+  border-bottom: 1px solid #6161ff;
+  border-radius: 0 0 0 10px;
+  margin-top: -9px;
+}
+
+.entry.condition-group .entry:last-child:after {
+  border-top: unset;
+  border-bottom: 1px solid #FFA940;
+}
+
+.entry:only-child:after {
+  width: 10px;
+  height: 0px;
+  margin-top: 1px;
+  border-radius: 0px;
+}
+
+.entry:only-child:before {
+  display: none;
+}

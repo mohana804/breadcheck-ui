@@ -1,0 +1,617 @@
+// components/FinancialDashboard.module.scss
+.dashboard {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+
+  h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #212529;
+    margin: 0;
+  }
+}
+
+.periodSelector {
+  display: flex;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.periodBtn {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #f8f9fa;
+  }
+
+  &.active {
+    background-color: #343a40;
+    color: white;
+  }
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+
+
+.overviewSection {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 24px;
+  }
+
+  .overviewCard, .budgetCard, .guardrailsCard {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+
+    h3 {
+      margin: 0 0 16px;
+      font-size: 18px;
+      font-weight: 500;
+    }
+  }
+
+  .overviewStats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .stat {
+    .statValue {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .statLabel {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #6b7280;
+      font-size: 14px;
+
+      .colorIndicator {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+      }
+    }
+  }
+
+  .viewLink {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 14px;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  .budgetStatus {
+    margin-bottom: 16px;
+
+    .onTrack {
+      background: #dcfce7;
+      color: #166534;
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+  }
+
+  .budgetValues {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
+
+  .budgetStat {
+    .budgetValue {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .budgetLabel {
+      color: #6b7280;
+      font-size: 14px;
+    }
+  }
+
+  .budgetChart {
+    height: 4px;
+    background: #e5e7eb;
+    border-radius: 2px;
+
+    .chartLine {
+      width: 75%;
+      height: 100%;
+      background: #10b981;
+      border-radius: 2px;
+    }
+  }
+
+  .guardrailsChart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+  }
+
+  .circularProgress {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 8px solid #e5e7eb;
+    border-top-color: #ef4444;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    .progressValue {
+      font-size: 24px;
+      font-weight: 600;
+      color: #ef4444;
+    }
+
+    .progressLabel {
+      font-size: 14px;
+      color: #6b7280;
+    }
+  }
+
+.serviceSection {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: #212529;
+  }
+}
+
+.dateRange {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 24px;
+}
+
+.serviceCards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.serviceCard {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 16px;
+  border-left: 4px solid transparent;
+
+  &:nth-child(1) { border-left-color: #007bff; }
+  &:nth-child(2) { border-left-color: #17a2b8; }
+  &:nth-child(3) { border-left-color: #ffc107; }
+  &:nth-child(4) { border-left-color: #e83e8c; }
+  &:nth-child(5) { border-left-color: #28a745; }
+  &:nth-child(6) { border-left-color: #6c757d; }
+  &:nth-child(7) { border-left-color: #343a40; }
+}
+
+.serviceHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.serviceIndicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.serviceName {
+  font-size: 12px;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.serviceAmount {
+  font-size: 20px;
+  font-weight: 700;
+  color: #212529;
+}
+
+.chartContainer {
+  margin-top: 30px;
+}
+
+.chartWrapper {
+  display: flex;
+  height: 250px;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.yAxis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  width: 60px;
+  height: 200px;
+  padding-right: 12px;
+}
+
+.yAxisLabel {
+  font-size: 12px;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.chartArea {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 220px;
+}
+
+.chartBars {
+  display: flex;
+  align-items: end;
+  gap: 2px;
+  width: 100%;
+  height: 200px;
+  padding: 0 4px;
+}
+
+.chartBarContainer {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: end;
+  position: relative;
+  cursor: pointer;
+  
+  &:hover .chartBar {
+    opacity: 0.8;
+    transform: scaleX(1.1);
+  }
+}
+
+.chartBar {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  min-height: 8px;
+  border-radius: 2px 2px 0 0;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.barSegment {
+  width: 100%;
+  transition: all 0.2s ease;
+}
+
+.xAxis {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 20px;
+  padding: 8px 4px 0 4px;
+  font-size: 12px;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.xAxisLabel {
+  flex: 1;
+  text-align: center;
+  
+  &:first-child {
+    text-align: left;
+  }
+  
+  &:last-child {
+    text-align: right;
+  }
+}
+
+.tooltip {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 1000;
+  margin-bottom: 8px;
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 6px solid transparent;
+    border-top-color: rgba(0, 0, 0, 0.9);
+  }
+}
+
+.tooltipHeader {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.tooltipContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tooltipItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tooltipIndicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tooltipLabel {
+  flex: 1;
+  text-align: left;
+}
+
+.tooltipValue {
+  font-weight: 600;
+  text-align: right;
+}
+
+.tooltipTotal {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+}
+
+.tableSection {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.tableTabs {
+  display: flex;
+  border-bottom: 1px solid #e9ecef;
+  padding: 0 24px;
+}
+
+.tabBtn {
+  padding: 16px 0;
+  margin-right: 32px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6c757d;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s ease;
+
+  &:hover {
+    color: #212529;
+  }
+
+  &.active {
+    color: #212529;
+    border-bottom-color: #007bff;
+  }
+}
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+
+  th {
+    text-align: left;
+    padding: 16px 24px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+  }
+
+  td {
+    padding: 16px 24px;
+    border-bottom: 1px solid #f1f3f4;
+    font-size: 14px;
+    color: #212529;
+  }
+
+  tr:hover {
+    background-color: #f8f9fa;
+  }
+}
+
+.statusBadge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.statusPending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.statusApproved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.statusReview {
+  background-color: #cce5ff;
+  color: #004085;
+}
+
+.statusAccepted {
+  background-color: #cce5ff;
+  color: #004085;
+}
+
+.ownerCell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.actionBtn {
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  color: #6c757d;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+
+  &:hover {
+    background-color: #f8f9fa;
+  }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 10px;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .overviewSection {
+    grid-template-columns: 1fr;
+  }
+
+  .budgetValues {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .serviceCards {
+    grid-template-columns: 1fr;
+  }
+
+  .chartWrapper {
+    flex-direction: column;
+    height: auto;
+    padding: 16px;
+  }
+
+  .yAxis {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 20px;
+    padding: 0;
+    margin-bottom: 12px;
+  }
+
+  .chartArea {
+    height: 180px;
+  }
+
+  .chartBars {
+    height: 160px;
+  }
+
+  .tooltip {
+    position: fixed;
+    left: 20px !important;
+    right: 20px !important;
+    transform: none !important;
+    width: auto;
+    min-width: auto;
+  }
+
+  .tableTabs {
+    overflow-x: auto;
+    padding: 0 16px;
+  }
+
+  .dataTable {
+    th, td {
+      padding: 12px 16px;
+      font-size: 12px;
+    }
+  }
+}

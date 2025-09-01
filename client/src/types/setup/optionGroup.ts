@@ -1,0 +1,35 @@
+import { IBundleProduct, IProduct } from './product';
+import { ITag } from '../common';
+
+export type IOptionGroup = {
+  id: string;
+  name: string;
+  description: string;
+  ownerId: string;
+  ownerName: string;
+  status: string;
+  qwExtId: string;
+  isActive: boolean;
+  isLatest: boolean;
+  createdBy: string;
+  createdDate: number;
+  lastModifiedBy: string;
+  lastModifiedDate: number;
+  tags: ITag[];
+  tenantId: string;
+  customFields: any;
+  type: string;
+  minTotalQuantity: number;
+  maxTotalQuantity: number;
+  image: string;
+  minOptions: number;
+  maxOptions: number;
+  fixed: boolean;
+  options: IProduct[];
+  productBundles: IBundleProduct[];
+  optionCount: number;
+  standaloneCount: number;
+  isSearchable: boolean;
+  sellingFrequency: string;
+  searchable: boolean;
+};

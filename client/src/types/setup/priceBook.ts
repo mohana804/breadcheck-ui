@@ -1,0 +1,31 @@
+import { ITag } from '../common';
+
+export type IPriceBook = {
+  id: string;
+  name: string;
+  description: string;
+  ownerId: string;
+  ownerName: string;
+  status: string;
+  qwExtId: string;
+  isActive: boolean;
+  isLatest: boolean;
+  createdBy: string;
+  createdDate: number;
+  lastModifiedBy: string;
+  lastModifiedDate: number;
+  tags: ITag[];
+  tenantId: string;
+  customFields: any;
+  currencyIsoCode: string;
+  currencyId: string;
+  isStandard: boolean;
+  accountId: string;
+  accountNumber: string;
+  accountName: string;
+  scope: string;
+  isSearchable: boolean;
+  priceListScopeId: string;
+  standard: boolean;
+  searchable: boolean;
+};

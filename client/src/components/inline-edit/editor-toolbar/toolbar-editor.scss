@@ -1,0 +1,86 @@
+.toolbar-editor {
+  .menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: #242e39;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .menu-button img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+  }
+
+  .menu-button:hover,
+  .menu-button.is-active {
+    background-color: #edf1f6;
+    color: #242e39;
+  }
+
+  .menu-button:disabled {
+    color: #c7cdd4;
+    cursor: not-allowed;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-button {
+    padding: 4px !important;
+    min-width: 28px;
+    min-height: 28px;
+  }
+
+  .menu-button img {
+    width: 14px !important;
+    height: 14px !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .menu-button {
+    padding: 3px !important;
+    min-width: 24px;
+    min-height: 24px;
+  }
+
+  .menu-button img {
+    width: 12px !important;
+    height: 12px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .ant-input-prefix {
+    display: none !important;
+  }
+}
+
+.toolbar-scroll-hint {
+  position: relative;
+}
+
+.toolbar-scroll-hint::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 20px;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.8));
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .toolbar-scroll-hint::after {
+    width: 15px;
+  }
+}

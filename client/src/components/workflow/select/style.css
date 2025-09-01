@@ -1,0 +1,54 @@
+.ant-select-dropdown-empty {
+    display: none;
+}
+
+.ant-select-selector {
+    padding-right: 45px;
+}
+
+.operator{
+    border: none;
+    color: #EB2F96;
+}
+
+.bracket{
+    border: none;
+    color: #EB2F96;
+}
+
+.value{
+    border: none;
+    color: #6161FF;
+}
+
+.next{
+    border: none;
+    color: #00C5BD;
+}
+
+.tooltip__syntax{
+    position: absolute;
+    right: 22px;
+    top: 8px;
+}
+
+.icon__info > svg {
+    color: #6161ff;
+}
+
+.select-formula {
+    height: 38px;
+    border-radius: 8px;
+    border-color: transparent !important;
+    box-shadow: 0px 0 1px 0px rgba(255, 255, 255, 0.3) inset,
+    0px 0 1px 0px rgba(255, 255, 255, 0.25) inset,
+    1px 1.5px 4px 0px rgba(0, 0, 0, 0.08) inset,
+    1px 1.5px 4px 0px rgba(0, 0, 0, 0.1) inset !important;
+    &:hover,
+    &:has(input:focus) {
+      box-shadow: 0px -0.5px 1px 0px rgba(97, 97, 255, 0.3) inset,
+      0px -0.5px 1px 0px rgba(97, 97, 255, 0.25) inset,
+      1px 1.5px 4px 0px rgba(97, 97, 255, 0.08) inset,
+      1px 1.5px 4px 0px rgba(97, 97, 255, 0.1) inset !important;
+    }
+}

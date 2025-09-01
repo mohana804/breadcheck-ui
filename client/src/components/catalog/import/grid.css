@@ -1,0 +1,11 @@
+.ag-invisible {
+  display: none !important;
+}
+
+.ag-cell:has(.ag-row-group-leaf-indent.ag-row-group-indent-1) {
+  padding-left: 44px;
+}
+
+.ag-cell .ag-row-group-leaf-indent {
+  margin-left: 0 !important;
+}

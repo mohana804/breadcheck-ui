@@ -1,0 +1,36 @@
+import { ITag } from '../common';
+
+export type ICampaign = {
+  id: string;
+  name: string;
+  description: string;
+  ownerId: string;
+  ownerName: string;
+  status: string;
+  qwExtId: string;
+  isActive: boolean;
+  isLatest: boolean;
+  createdBy: string;
+  createdDate: number;
+  lastModifiedBy: string;
+  lastModifiedDate: number;
+  tags: ITag[];
+  tenantId: string;
+  customFields: Object;
+  campaignType: string;
+  startDate: number;
+  endDate: number;
+  budgetedCost: number;
+  actualCost: number;
+  numberOfConvertedLeads: number;
+  currencyIsoCode: string;
+  currencyId: string;
+  expectedRevenue: number;
+  numberOfLeads: number;
+  numberOfOpportunities: number;
+  parentCampaignId: string;
+  parentCampaignName: string;
+  amountAllOpportunities: number;
+  amountWonOpportunities: number;
+  numberOfWonOpportunities: number;
+};

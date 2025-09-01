@@ -1,0 +1,27 @@
+export type IContact = {
+  id: string;
+  name: string;
+  description: string;
+  isActive: boolean;
+  isLatest: boolean;
+  type: string;
+  accountId: string;
+  accountName: string;
+  prefix: string;
+  firstName: string;
+  middleName: string;
+  lastName: string;
+  suffix: string;
+  phone: string;
+  mobilePhone: string;
+  email: string;
+  gender: string;
+  genderPronouns: string;
+  department: string;
+  title: string;
+  reportsToId: string;
+  groupContact: boolean;
+  primary: boolean;
+  ownerId: string;
+  ownerName: string;
+};

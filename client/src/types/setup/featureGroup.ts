@@ -1,0 +1,32 @@
+import { IProduct, ProductModelType } from './product';
+import { ITag } from '../common';
+
+export type IFeatureGroup = {
+  attributeMappings: any[];
+  createdBy: string;
+  createdDate: number;
+  customFields: any;
+  description: string;
+  featureGroupId: string;
+  featureGroupName: string;
+  featureId: string;
+  featureName: string;
+  features: IProduct[];
+  includedAddOns: IProduct[];
+  optionalAddOns: IProduct[];
+  id: string;
+  isActive: boolean;
+  isLatest: boolean;
+  lastModifiedBy: boolean;
+  lastModifiedDate: number;
+  name: string;
+  ownerId: string;
+  ownerName: string;
+  model: ProductModelType;
+  productId: string;
+  qwExtId: string;
+  status: string;
+  tags: ITag[];
+  kvTags: any;
+  tenantId: string;
+};
